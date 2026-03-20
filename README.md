@@ -240,9 +240,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 **Contact**
 
-**Aakriti** - [Your Email] - [Your LinkedIn]
+**Aakriti** - [aakriti.kumari@aus.ac.in] - [www.linkedin.com/in/aakriti-kumari-129020259]
 
-Project Link: [https://github.com/YOUR_USERNAME/bldc-motor-monitoring](https://github.com/YOUR_USERNAME/bldc-motor-monitoring)
+Project Link: [https://github.com/aakritikumari-art/bldc-motor-monitoring]  (https://github.com/aakritikumari-art/bldc-motor-monitoring)
 
 ---
 
